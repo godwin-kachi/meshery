@@ -7,3 +7,6 @@ I have a little background in JavaScript and I will love to do greater things wi
 I look forward to be able to contribute to the cores of Meshery.
 
 I can't wait to get started.
+
+[LinkedIn](https://www.linkedin.com/in/godwinkachi/)
+[X](https://x.com/godwin_kachi)
